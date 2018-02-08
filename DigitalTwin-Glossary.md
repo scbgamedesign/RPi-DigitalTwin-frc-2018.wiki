@@ -12,4 +12,4 @@ For more information see https://en.wikipedia.org/wiki/Digital_twin
 
 **Digital Model:** The post processed data from the Digital Twin's competition performance combined with historical data about the robot to help ascertain and leverage relevant data.
 
-**Minimum Implementation:** The simplest level of operation of the Raspberry Pi subsystem to qualify it as a Digital Twin. This includes data acquisition from sensors and processing that data to some degree for diagnostic and maintenance.  It also/or includes companion visual representation of the robot and interactive messaging.
+**Minimum Implementation:** The simplest level of operation of the Raspberry Pi subsystem to qualify it as a Digital Twin. This includes data acquisition from sensors and processing that data to some degree for diagnostics and maintenance.  It also/or includes companion visual representation of the robot and interactive messaging.
