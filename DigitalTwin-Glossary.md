@@ -10,4 +10,6 @@ For more information see https://en.wikipedia.org/wiki/Digital_twin
 
 **Monitoring, Diagnostics and Prognostics:** The in competition real-time collection and processing of the robot sensor data by the Digital Twin to give the team in the pits actionable adjustment and maintenance information as soon as possible and to mitigate after the fact diagnostic and calculation errors for improved subsequent competition performance and outcome.
 
-**Digital Model:** The post processed data from the Digital Twin's competition performance combined with historical data about the robot to help ascertain and leverage relevant data. 
+**Digital Model:** The post processed data from the Digital Twin's competition performance combined with historical data about the robot to help ascertain and leverage relevant data.
+
+**Minimum Implementation:** The simplest level of operation of the Raspberry Pi subsystem to qualify it as a Digital Twin. This includes data acquisition from sensors and processing that data to some degree for diagnostic and maintenance.  It also/or includes companion visual representation of the robot and interactive messaging.
